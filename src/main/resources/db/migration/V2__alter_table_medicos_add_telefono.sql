@@ -1,0 +1,1 @@
+ALTER table medicos ADD COLUMN telefono VARCHAR(20) NOT NULL;
